@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abigail Nomsu Limited </title>
+    <!-- Load Tailwind CSS via CDN --><script src="https://cdn.tailwindcss.com"></script>
+    <!-- Configure Tailwind to use the Inter font and NEW GREEN COLOR SCHEME --><script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary': '#1E4030', // Deep Forest Green (Text, Footer)
+                        'secondary': '#D4E9D7', // Pale Mint/Sage Background
+                        'accent': '#38A169', // Vibrant Medium Green (Buttons, Highlights)
+                        'background': '#F8FCF8', // Off-White/Light Background
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom styles for the Inter font and smooth scroll */
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+            background-color: #F8FCF8; /* Matches background color */
+        }
+        /* Hero background image style */
+        #home-background {
+            background-image: url('https://vegetalfoods.com/wp-content/uploads/2022/07/Food-Ingredients-Foodstuff-in-Nigerian-Kitchen.jpg'); /* Your provided image */
+            background-size: cover;
+            background-position: center;
+            position: relative;
+        }
+        #home-background::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            /* Increased overlay opacity to 0.85 for better text visibility */
+            background: rgba(30, 64, 48, 0.85); /* Dark green overlay for text readability */
+            z-index: 1;
+        }
+        #home-background .container {
+            position: relative;
+            z-index: 2; /* Ensure text is above the overlay */
+        }
+    </style>
+</head>
+<body class="text-primary">
+
+    <!-- Header and Navigation --><header class="sticky top-0 z-50 bg-primary text-white shadow-md">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center py-2">
+            <!-- Logo/Brand --><a href="#home" class="flex items-center" aria-label="Abigail Nomsu Limited Home">
+                <img src="img/AbigailN-removebg-preview (1).png" alt="Abigail Nomsu Limited Logo" class="h-20 w-auto">
+            </a>
+
+            <!-- Desktop Navigation --><nav class="hidden md:flex space-x-8 text-lg font-medium">
+                <a href="#services" class="hover:text-secondary transition duration-300">SERVICES</a>
+                <a href="#products" class="hover:text-secondary transition duration-300">PRODUCTS</a>
+                <a href="#about" class="hover:text-secondary transition duration-300">ABOUT</a>
+                <!-- REVERTED BUTTON LINK: Now links to the #contact section --><a href="#contact" class="px-4 py-2 bg-accent text-white rounded-full hover:bg-white hover:text-primary transition duration-300 shadow-lg">Contact Us</a>
+            </nav>
+
+            <!-- Mobile Menu Button (Hamburger) --><button id="mobile-menu-button" class="md:hidden text-white text-3xl focus:outline-none" aria-label="Toggle menu" aria-expanded="false">
+                &#9776;
+            </button>
+        </div>
+
+        <!-- Mobile Navigation Menu (hidden by default) --><div id="mobile-menu" class="hidden md:hidden">
+            <nav class="px-4 pt-2 pb-4 space-y-2">
+                <a href="#services" class="block px-3 py-2 rounded-md text-base font-medium text-white hover:bg-accent transition duration-150">SERVICES</a>
+                <a href="#products" class="block px-3 py-2 rounded-md text-base font-medium text-white hover:bg-accent transition duration-150">PRODUCTS</a>
+                <a href="#about" class="block px-3 py-2 rounded-md text-base font-medium text-white hover:bg-accent transition duration-150">ABOUT</a>
+                <a href="#contact" class="block px-3 py-2 rounded-md text-base font-medium text-white hover:bg-accent transition duration-150">CONTACT</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- 1. Hero Section - WITH NEW BACKGROUND IMAGE AND OVERLAY --><section id="home-background" class="relative overflow-hidden pt-16 pb-20 md:pt-24 md:pb-32 text-white">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8 flex flex-col items-center justify-center text-center gap-10">
+                <!-- Text Content --><div class="md:w-3/4 lg:w-2/3 max-w-2xl">
+                    <!-- UPDATED HEADLINE: Changed accent color to text-secondary for visibility --><h1 class="text-5xl lg:text-7xl font-extrabold leading-tight mb-4 text-white">
+                        Bringing <span class="text-secondary block">Home to Your Doorstep.</span>
+                    </h1>
+                    <!-- UPDATED PARAGRAPH CONTENT --><p class="text-xl text-white/90 mb-8 max-w-lg mx-auto">
+                        Authentic Nigerian raw foods and delicacies. Your trusted personal shopper connecting Africans in diaspora with the taste of home.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. Services Section (Updated Content and Layout) --><section id="services" class="py-20 bg-white">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <!-- Title updated to reflect NEW SERVICES CONTENT --><h2 class="text-4xl font-bold text-center mb-4 text-primary">Our Services</h2>
+                <p class="text-lg text-center mb-12 text-primary/70 max-w-3xl mx-auto">
+                    Comprehensive solutions for all your Nigerian food and merchandise needs
+                </p>
+
+                <!-- Updated Grid Layout: 2 columns on mobile, 4 columns on large screens --><div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                    
+                    <!-- Service 1: Personal Shopping --><div class="text-center p-8 bg-background rounded-2xl shadow-lg hover:shadow-xl transition duration-300 border border-secondary">
+                        <div class="text-accent mb-4 flex justify-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-12 h-12"><path d="M2.25 2.25a.75.75 0 000 1.5h1.386c.17 0 .318.114.362.278l2.558 9.592a3.752 3.752 0 00-2.806 3.63c0 .414.336.75.75.75h15.75a.75.75 0 000-1.5H5.378A2.25 2.25 0 017.5 15h11.218a.75.75 0 00.674-.421 60.358 60.358 0 002.96-7.228.75.75 0 00-.525-.965A60.864 60.864 0 005.68 4.509l-.232-.867A1.875 1.875 0 003.636 2.25H2.25zM3.75 20.25a1.5 1.5 0 113 0 1.5 1.5 0 01-3 0zM16.5 20.25a1.5 1.5 0 113 0 1.5 1.5 0 01-3 0z" /></svg>
+                        </div><h3 class="text-xl font-semibold mb-2 text-primary">Personal Shopping</h3>
+                        <p class="text-primary/70">Dedicated service for Africans in diaspora seeking authentic Nigerian products and delicacies from home.</p>
+                    </div>
+
+                    <!-- Service 2: Import & Export --><div class="text-center p-8 bg-background rounded-2xl shadow-lg hover:shadow-xl transition duration-300 border border-secondary">
+                        <div class="text-primary mb-4 flex justify-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-12 h-12"><path d="M12 2a10 10 0 100 20 10 10 0 000-20zM10.62 18.35a8.02 8.02 0 01-4.97-4.22c.33.05.66.08 1 .08 2.21 0 4-1.79 4-4 0-.34-.03-.67-.08-1a8.02 8.02 0 014.22 4.97c-.05-.33-.08-.66-.08-1 0-2.21 1.79-4 4-4 .34 0 .67.03 1 .08a8.02 8.02 0 01-4.97 4.22c-.33-.05-.66-.08-1-.08-2.21 0-4 1.79-4 4 0 .34.03.67.08 1a8.02 8.02 0 01-4.22-4.97c.05.33.08.66.08 1 0 2.21-1.79 4-4 4-.34 0-.67-.03-1-.08z" /></svg>
+                        </div><h3 class="text-xl font-semibold mb-2 text-primary">Import & Export</h3>
+                        <p class="text-primary/70">Reliable import and export of premium Nigerian raw foods and agricultural products worldwide.</p>
+                    </div>
+
+                    <!-- Service 3: General Merchandise --><div class="text-center p-8 bg-background rounded-2xl shadow-lg hover:shadow-xl transition duration-300 border border-secondary">
+                        <div class="text-primary mb-4 flex justify-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-12 h-12"><path fill-rule="evenodd" d="M3 3.75A.75.75 0 013.75 3h16.5a.75.75 0 01.75.75v16.5a.75.75 0 01-.75.75H3.75a.75.75 0 01-.75-.75V3.75zm17.25 2.25v-1.5H3.75v1.5h16.5zM4.5 12a.75.75 0 01.75-.75h13.5a.75.75 0 010 1.5H5.25a.75.75 0 01-.75-.75z" clip-rule="evenodd" /></svg>
+                        </div><h3 class="text-xl font-semibold mb-2 text-primary">General Merchandise</h3>
+                        <p class="text-primary/70">Wide selection of African products, ingredients, and cultural items delivered to your location.</p>
+                    </div>
+                    
+                    <!-- Service 4: Global Delivery --><div class="text-center p-8 bg-background rounded-2xl shadow-lg hover:shadow-xl transition duration-300 border border-secondary">
+                        <div class="text-primary mb-4 flex justify-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-12 h-12"><path d="M12.378 1.602a.75.75 0 00-.756 0L3 6.632l6.905 3.946a.75.75 0 00.756 0L21 6.632l-8.622-5.03zM21.75 7.93l-9 5.143a.75.75 0 01-.756 0l-9-5.143.004 8.433c0 .414.336.75.75.75h16.5a.75.75 0 00.75-.75V7.93z" /></svg>
+                        </div><h3 class="text-xl font-semibold mb-2 text-primary">Global Delivery</h3>
+                        <p class="text-primary/70">Fast and secure international shipping ensuring your products arrive fresh and on time.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Products Section (UPDATED CONTENT) --><section id="products" class="py-20 bg-secondary">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <!-- Title updated to reflect NEW PRODUCTS --><h2 class="text-4xl font-bold text-center mb-4 text-primary">Nigerian Delicacies</h2>
+                <p class="text-lg text-center mb-12 text-primary/70 max-w-3xl mx-auto">
+                    Authentic raw foods and ingredients straight from Nigeria
+                </p>
+
+                <!-- Product Grid: 6 Items, 3 per row on desktop --><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                    <!-- Product 1: Nigerian Yam - IMAGE SOURCE REVERTED --><div class="bg-white rounded-xl shadow-xl overflow-hidden transform hover:translate-y-[-5px] transition duration-300">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDH9Bvf3wUXo6Ga2R_AOr4Ndz4HokEn5ku7A&s" alt="Fresh Yam Tubers" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-2xl font-semibold mb-2 text-primary">Nigerian Yam</h3>
+                            <p class="text-primary/70">Fresh, premium quality yam tubers, perfect for pottage or pounded yam.</p>
+                        </div>
+                    </div>
+
+                    <!-- Product 2: Palm Oil - IMAGE SOURCE (Kept) --><div class="bg-white rounded-xl shadow-xl overflow-hidden transform hover:translate-y-[-5px] transition duration-300">
+                        <img src="https://chomart.com/storage/images/4l-palm-oil-7fzyi42253.webp" alt="Red Palm Oil" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-2xl font-semibold mb-2 text-primary">Palm Oil</h3>
+                            <p class="text-primary/70">Pure, authentic red palm oil, essential for traditional stews and soups.</p>
+                        </div>
+                    </div>
+
+                    <!-- Product 3: Beans & Grains - IMAGE SOURCE (Kept) --><div class="bg-white rounded-xl shadow-xl overflow-hidden transform hover:translate-y-[-5px] transition duration-300">
+                        <img src="https://wigmoretrading.com/wp-content/uploads/2025/08/raw-materials-1.jpg" alt="Assorted Beans and Grains" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-2xl font-semibold mb-2 text-primary">Beans & Grains</h3>
+                            <p class="text-primary/70">Assorted beans, millet, and grains for preparing classic Nigerian meals.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Product 4: Cassava - IMAGE SOURCE UPDATED --><div class="bg-white rounded-xl shadow-xl overflow-hidden transform hover:translate-y-[-5px] transition duration-300">
+                        <img src="https://cdn-img.freshdi.com/1024x1024/files/55b0b18984706d5e41b294147c230485.jpg" alt="Cassava Roots and Flour" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-2xl font-semibold mb-2 text-primary">Cassava</h3>
+                            <p class="text-primary/70">Fresh cassava roots and derived products like Garri and Fufu powder.</p>
+                        </div>
+                    </div>
+
+                    <!-- Product 5: Spices & Seasonings - IMAGE SOURCE UPDATED --><div class="bg-white rounded-xl shadow-xl overflow-hidden transform hover:translate-y-[-5px] transition duration-300">
+                        <img src="https://agroye-bucket.s3.us-east-2.amazonaws.com/photos/shares/seasoning.jpg" alt="Nigerian Spices and Peppers" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-2xl font-semibold mb-2 text-primary">Spices & Seasonings</h3>
+                            <p class="text-primary/70">Authentic Nigerian spices and peppers to give your dishes the perfect flavor.</p>
+                        </div>
+                    </div>
+
+                    <!-- Product 6: Plantain - IMAGE SOURCE UPDATED --><div class="bg-white rounded-xl shadow-xl overflow-hidden transform hover:translate-y-[-5px] transition duration-300">
+                        <img src="https://cdn.shopify.com/s/files/1/0535/2785/files/Blog_1_Picture_1.jpg?v=1717095680" alt="Fresh Plantains" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-2xl font-semibold mb-2 text-primary">Plantain</h3>
+                            <p class="text-primary/70">Fresh green and ripe plantains, ideal for frying, boiling, or making chips.</p>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Removed the "View All Products & Order" button --></div>
+        </section>
+
+        <!-- 4. About Section (UPDATED CONTENT: Replaced Testimonials with a professional About Us) --><section id="about" class="py-20 bg-background">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-4xl font-bold text-center mb-8 text-primary">About Abigail Nomsu Limited</h2>
+
+                <div class="max-w-4xl mx-auto space-y-8">
+                    <!-- Core Mission Statement - REMOVED ACCENT TOP BORDER --><div class="bg-white p-10 rounded-2xl shadow-xl">
+                        <p class="text-lg mb-4 text-primary/90 leading-relaxed">
+                            Founded with a passion for connecting the African diaspora to the authentic flavors of home, Abigail Nomsu Limited serves as your dedicated personal shopper and premium importer of **Nigerian raw foods and merchandise**. We understand the longing for fresh, quality ingredients that are often hard to find abroad.
+                        </p>
+                        <p class="text-lg text-primary/90 leading-relaxed">
+                            Our mission is to bridge this gap by sourcing the finest yams, plantains, palm oil, spices, and general African merchandise directly from local Nigerian markets and trusted suppliers. Every product is handled with care to ensure it retains its quality and freshness, delivering the true taste of Nigeria right to your doorstep, no matter where you are in the world.
+                        </p>
+                    </div>
+
+                    <!-- Promises Cards --><div class="flex flex-wrap md:flex-nowrap gap-6 text-center md:text-left">
+                        <div class="w-full md:w-1/2 p-6 bg-secondary rounded-xl shadow-md">
+                            <h3 class="text-2xl font-semibold text-primary mb-2">Our Quality Promise</h3>
+                            <p class="text-primary/70">We guarantee high-quality, authentic products and reliable, efficient global delivery service every time.</p>
+                        </div>
+                        <div class="w-full md:w-1/2 p-6 bg-secondary rounded-xl shadow-md">
+                            <h3 class="text-2xl font-semibold text-primary mb-2">Personalized Service</h3>
+                            <p class="text-primary/70">From sourcing rare ingredients to handling customs, we manage the entire process so you receive exactly what you need.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- 5. Contact Section (UPDATED: Static Contact Information) --><section id="contact" class="py-20 bg-white">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-4xl font-bold text-center mb-4 text-primary">Get In Touch</h2>
+                <p class="text-lg text-center mb-12 text-primary/70 max-w-3xl mx-auto">
+                    We are dedicated to sourcing and delivering Nigerian authenticity to you. Find our details below.
+                </p>
+
+                <div class="max-w-xl mx-auto p-8 bg-secondary rounded-2xl shadow-2xl space-y-8">
+                    
+                    <!-- New Introductory Message and CTAs (as requested) --><div class="text-center pb-8 border-b border-primary/20 mb-8">
+                        <h3 class="text-2xl font-bold text-primary mb-2">Send Us a Message</h3>
+                        <p class="text-primary/70 mb-6">
+                            Whether you're looking for specific products, need bulk orders, or have questions about our services, we're here to help. Reach out via phone or email and we'll respond promptly.
+                        </p>
+                        <div class="flex flex-col sm:flex-row justify-center space-y-4 sm:space-y-0 sm:space-x-4">
+                            <!-- Send Email Button --><a href="mailto:abigaildabo@gmail.com" class="px-6 py-3 bg-primary text-white font-semibold rounded-full shadow-lg hover:bg-accent transition duration-300 flex items-center justify-center space-x-2">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-5 h-5"><path d="M1.5 8.67v8.58a3 3 0 003 3h15a3 3 0 003-3V8.67l-8.928 5.493a3 3 0 01-3.144 0L1.5 8.67z" /><path d="M22.5 6.908V6.75a3 3 0 00-3-3h-15a3 3 0 00-3 3v.158l9.714 5.978a1.5 1.5 0 001.572 0L22.5 6.908z" /></svg>
+                                <span>Send Email</span>
+                            </a>
+                            <!-- Call Now Button --><a href="tel:+2348063504786" class="px-6 py-3 bg-accent text-white font-semibold rounded-full shadow-lg hover:bg-primary transition duration-300 flex items-center justify-center space-x-2">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-5 h-5"><path fill-rule="evenodd" d="M1.5 4.5a3 3 0 013-3h1.372c.86 0 1.61.586 1.842 1.448l.397 1.502c.23.87-.184 1.807-.98 2.29l-1.12 1.12a1.5 1.5 0 00-.43 1.061l.01.263c.124.777.45 1.503.92 2.162.47.66.997 1.257 1.623 1.782.626.525 1.22.952 1.782 1.623.66.47 1.385.797 2.162.92l.263.01a1.5 1.5 0 001.06-.43l1.12-1.12a1.5 1.5 0 012.29-.98l1.502.397a1.875 1.875 0 011.448 1.842v1.372a3 3 0 01-3 3h-1.372c-5.082 0-9.668-3.558-11.12-8.448A11.952 11.952 0 011.5 4.5z" clip-rule="evenodd" /></svg>
+                                <span>Call Now</span>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 text-center">
+                        <!-- Phone/WhatsApp --><div class="space-y-2">
+                            <div class="text-5xl text-accent flex justify-center">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-14 h-14"><path fill-rule="evenodd" d="M1.5 4.5a3 3 0 013-3h1.372c.86 0 1.61.586 1.842 1.448l.397 1.502c.23.87-.184 1.807-.98 2.29l-1.12 1.12a1.5 1.5 0 00-.43 1.061l.01.263c.124.777.45 1.503.92 2.162.47.66.997 1.257 1.623 1.782.626.525 1.22.952 1.782 1.623.66.47 1.385.797 2.162.92l.263.01a1.5 1.5 0 001.06-.43l1.12-1.12a1.5 1.5 0 012.29-.98l1.502.397a1.875 1.875 0 011.448 1.842v1.372a3 3 0 01-3 3h-1.372c-5.082 0-9.668-3.558-11.12-8.448A11.952 11.952 0 011.5 4.5z" clip-rule="evenodd" /></svg>
+                            </div>
+                            <h3 class="text-xl font-semibold text-primary">Phone / WhatsApp</h3>
+                            <a href="tel:+2348063504786" class="text-lg text-primary/90 hover:text-accent transition duration-150 block font-medium">+234 806 350 4786</a>
+                        </div>
+
+                        <!-- Email --><div class="space-y-2">
+                            <div class="text-5xl text-accent flex justify-center">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-14 h-14"><path d="M1.5 8.67v8.58a3 3 0 003 3h15a3 3 0 003-3V8.67l-8.928 5.493a3 3 0 01-3.144 0L1.5 8.67z" /><path d="M22.5 6.908V6.75a3 3 0 00-3-3h-15a3 3 0 00-3 3v.158l9.714 5.978a1.5 1.5 0 001.572 0L22.5 6.908z" /></svg>
+                            </div>
+                            <h3 class="text-xl font-semibold text-primary">Email</h3>
+                            <a href="mailto:abigaildabo@gmail.com" class="text-lg text-primary/90 hover:text-accent transition duration-150 block font-medium">abigaildabo@gmail.com</a>
+                        </div>
+                    </div>
+
+                    <div class="text-center pt-8 border-t border-primary/20">
+                        <!-- Location --><div class="space-y-2 mb-8">
+                            <div class="text-5xl text-accent flex justify-center">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-14 h-14"><path fill-rule="evenodd" d="M11.54 22.351l.07.04.028.016a.76.76 0 00.723 0l.028-.015.071-.041a16.975 16.975 0 005.169-4.418 16.57 16.57 0 00-5.486-2.383l-.002-.001c-.38.04-.76.1-1.14.15l-.001.001c-.38-.05-.76-.11-1.14-.15a16.57 16.57 0 00-5.486 2.383 16.975 16.975 0 005.17 4.418zM12 1.5c-5.166 0-9.36 4.194-9.36 9.36 0 5.166 4.194 9.36 9.36 9.36 5.166 0 9.36-4.194 9.36-9.36 0-5.166-4.194-9.36-9.36-9.36zM12 15a3 3 0 100-6 3 3 0 000 6z" clip-rule="evenodd" /></svg>
+                            </div>
+                            <h3 class="text-xl font-semibold text-primary">Location</h3>
+                            <p class="text-lg text-primary/90 font-medium">New G.R.A Phase 1, Opposite Royal Resident Hotel, Port Harcourt, Rivers State, Nigeria</p>
+                        </div>
+                        
+                        <!-- Business Hours --><div class="max-w-xs mx-auto space-y-2">
+                            <h3 class="text-2xl font-semibold text-primary mb-3 flex items-center justify-center">
+                                <div class="text-accent mr-3">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-8 h-8"><path fill-rule="evenodd" d="M12 2.25c-5.385 0-9.75 4.365-9.75 9.75s4.365 9.75 9.75 9.75 9.75-4.365 9.75-9.75S17.385 2.25 12 2.25zM12.75 6a.75.75 0 00-1.5 0v6c0 .414.336.75.75.75h4.5a.75.75 0 000-1.5h-3.75V6z" clip-rule="evenodd" /></svg>
+                                </div>
+                                Business Hours (WAT)
+                            </h3>
+                            <div class="text-lg text-primary/90 space-y-1">
+                                <p class="flex justify-between">
+                                    <span class="font-semibold">Monday - Saturday:</span>
+                                    <span>8:00 AM - 6:00 PM</span>
+                                </p>
+                                <p class="flex justify-between">
+                                    <span class="font-semibold">Sunday:</span>
+                                    <span class="text-red-700 font-semibold">Closed</span>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer --><footer id="footer" class="bg-primary text-white py-10">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="mb-4 text-xl font-bold">Abigail Nomsu Limited</div>
+            <p class="text-sm mb-4">Crafting culinary perfection for your most cherished moments.</p>
+            
+            <div class="flex justify-center space-x-6 text-2xl mb-6">
+                <!-- Phone/WhatsApp Contact --><a href="https://wa.me/2348063504786" target="_blank" class="hover:text-secondary transition duration-300" aria-label="Call or WhatsApp: +234 806 350 4786">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-7 h-7"><path fill-rule="evenodd" d="M1.5 4.5a3 3 0 013-3h1.372c.86 0 1.61.586 1.842 1.448l.397 1.502c.23.87-.184 1.807-.98 2.29l-1.12 1.12a1.5 1.5 0 00-.43 1.061l.01.263c.124.777.45 1.503.92 2.162.47.66.997 1.257 1.623 1.782.626.525 1.22.952 1.782 1.623.66.47 1.385.797 2.162.92l.263.01a1.5 1.5 0 001.06-.43l1.12-1.12a1.5 1.5 0 012.29-.98l1.502.397a1.875 1.875 0 011.448 1.842v1.372a3 3 0 01-3 3h-1.372c-5.082 0-9.668-3.558-11.12-8.448A11.952 11.952 0 011.5 4.5z" clip-rule="evenodd" /></svg>
+                </a>
+                <!-- Email Contact --><a href="mailto:abigaildabo@gmail.com" class="hover:text-secondary transition duration-300" aria-label="Email: abigaildabo@gmail.com">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-7 h-7"><path d="M1.5 8.67v8.58a3 3 0 003 3h15a3 3 0 003-3V8.67l-8.928 5.493a3 3 0 01-3.144 0L1.5 8.67z" /><path d="M22.5 6.908V6.75a3 3 0 00-3-3h-15a3 3 0 00-3 3v.158l9.714 5.978a1.5 1.5 0 001.572 0L22.5 6.908z" /></svg>
+                </a>
+                <!-- Instagram --><a href="https://www.instagram.com/your-profile" target="_blank" class="hover:text-secondary transition duration-300" aria-label="Instagram">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-7 h-7"><path fill-rule="evenodd" d="M12.315 2c-4.05.05-4.555.2-6.15.86C4.565 3.52 3.52 4.565 2.86 6.16c-.66 1.595-.81 2.1-.86 6.15-.05 4.05.2 4.555.86 6.15.66 1.595 1.705 2.64 3.3 3.3 1.595.66 2.1.81 6.15.86 4.05-.05 4.555-.2 6.15-.86 1.595-.66 2.64-1.705 3.3-3.3.66-1.595.81-2.1.86-6.15.05-4.05-.2-4.555-.86-6.15-.66-1.595-1.705-2.64-3.3-3.3C16.865 2.2 16.36 2.05 12.315 2zM12 7.25a4.75 4.75 0 100 9.5 4.75 4.75 0 000-9.5zM12 15a3 3 0 110-6 3 3 0 010 6zm4.75-8.25a1 1 0 100-2 1 1 0 000 2z" clip-rule="evenodd" /></svg>
+                </a>
+                <!-- Facebook --><a href="https://www.facebook.com/your-profile" target="_blank" class="hover:text-secondary transition duration-300" aria-label="Facebook">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-7 h-7"><path d="M12 2.032a9.99 9.99 0 018.164 4.538 9.99 9.99 0 01-1.263 12.817 9.99 9.99 0 01-13.802 0A9.99 9.99 0 013.836 6.57 9.99 9.99 0 0112 2.032zM16.5 8.25h-2.25a.75.75 0 00-.75.75v1.5h3a.75.75 0 010 1.5h-3v4.5a.75.75 0 01-1.5 0v-4.5h-1.5a.75.75 0 010-1.5h1.5v-1.5C13.5 7.403 14.153 6.75 15 6.75h1.5a.75.75 0 010 1.5z" /></svg>
+                </a>
+            </div>
+
+            <p class="text-xs text-white/70">
+                &copy; 2025 Abigail Nomsu Limited. All rights reserved.
+                <span class="mx-2">|</span> 
+                <a href="javascript:void(0)" onclick="openModal('privacy-modal')" class="hover:underline">Privacy Policy</a>
+            </p>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button (Fixed Bottom Right) --><a href="https://wa.me/2348063504786" target="_blank" class="fixed bottom-6 right-6 bg-accent hover:bg-primary text-white p-4 sm:p-5 rounded-full shadow-2xl transition duration-300 flex items-center space-x-2 z-50 transform hover:scale-110" aria-label="Chat with us on WhatsApp">
+        <!-- Simple Chat Icon SVG for high visibility and instant recognition --><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-6 h-6">
+            <path d="M12 2C6.477 2 2 6.477 2 12c0 1.5.344 2.924 1.002 4.195L2 22l6.195-1.002A9.974 9.974 0 0012 22c5.523 0 10-4.477 10-10S17.523 2 12 2zm3.89 13.567c-.207.355-.54.512-.907.512-.224 0-.448-.063-.672-.19-.395-.23-.88-.415-1.353-.54-.645-.168-1.28-.216-1.916-.144-1.25.14-2.457.65-3.56 1.488-.06.04-.12.08-.18.12-.04.032-.08.064-.12.096-.28.17-.672.336-1.064.336-.39 0-.784-.136-1.12-.425-.336-.29-.464-.67-.464-1.053 0-.17.064-.34.192-.51l.384-.51c.08-.1.16-.2.24-.316.08-.112.16-.224.24-.34.096-.15.224-.31.384-.48.16-.17.34-.36.54-.57.48-.48.96-.94 1.45-1.38 1.13-1.03 2.5-1.63 4.12-1.84.288-.032.576-.048.864-.048.112 0 .224.016.336.048.336.08.64.24.912.48.27.24.464.54.56.912.096.37.096.784.032 1.184-.048.24-.16.48-.36.72-.2.24-.48.464-.848.672z"/>
+        </svg>
+        <span class="hidden sm:inline font-semibold">Chat Us</span>
+    </a>
+
+    <!-- Privacy Policy Modal --><div id="privacy-modal" class="fixed inset-0 z-[100] hidden items-center justify-center bg-black bg-opacity-70 transition-opacity duration-300 overflow-y-auto">
+        <div class="bg-white rounded-xl shadow-2xl m-4 p-8 w-full max-w-4xl max-h-[90vh] overflow-y-auto relative text-primary">
+            <!-- Close Button --><button onclick="closeModal('privacy-modal')" class="absolute top-4 right-4 text-primary hover:text-red-600 transition duration-150 text-3xl font-bold p-1 leading-none" aria-label="Close policy">&#215;</button>
+            
+            <h2 class="text-3xl font-bold mb-6 text-primary border-b pb-2">Privacy Policy for Abigail Nomsu Limited</h2>
+            <p class="text-sm text-gray-500 mb-6">**Effective Date:** October 27, 2025</p>
+
+            <div class="prose max-w-none text-primary space-y-4">
+                <p>This Privacy Policy describes how Abigail Nomsu Limited ("the Company," "we," "us," or "our") collects, uses, and discloses your Personal Information when you visit, use our services, or make a purchase from our website or directly through communication channels.</p>
+
+                <!-- Section 1 --><h3 class="text-xl font-bold mt-6 mb-2">1. Information We Collect</h3>
+                <p class="font-semibold mb-1">A. Information You Directly Provide</p>
+                <p>When you engage with our services, such as placing an order, inquiring about bulk purchases, or using our "Contact Us" feature, you may provide us with the following Personal Information:</p>
+                <ul class="list-disc list-inside ml-4 space-y-1 text-sm text-primary/80">
+                    <li>**Contact Information:** Name, email address, phone number, and WhatsApp handle.</li>
+                    <li>**Order Information:** Shipping and billing addresses, delivery preferences, and details related to the products you request (e.g., specific raw foods, merchandise, quantities).</li>
+                    <li>**Payment Data:** While we do not store full payment card details, our payment processors may provide us with truncated data or confirmation details related to your transaction.</li>
+                </ul>
+                <p class="font-semibold mt-4 mb-1">B. Automatically Collected Information (Usage Data)</p>
+                <p>When you access our website, we automatically collect certain information about your device and interaction with the site, which may include:</p>
+                <ul class="list-disc list-inside ml-4 space-y-1 text-sm text-primary/80">
+                    <li>**Device Information:** IP address, browser type, operating system, and unique device identifiers.</li>
+                    <li>**Browsing Information:** Pages viewed, referring/exit pages, timestamps, and clickstream data.</li>
+                </ul>
+
+                <!-- Section 2 --><h3 class="text-xl font-bold mt-6 mb-2">2. How We Use Your Information</h3>
+                <p>We use the information we collect for the following purposes:</p>
+                <ul class="list-disc list-inside ml-4 space-y-1 text-sm text-primary/80">
+                    <li>**To Fulfill Orders and Provide Services:** To process your requests for personal shopping, import/export, and general merchandise; to confirm orders; to handle shipping and delivery logistics; and to manage billing and payments.</li>
+                    <li>**Communication:** To respond to your inquiries, provide customer support, and send you service-related communications.</li>
+                    <li>**Marketing and Promotions:** To send you promotional materials, newsletters, and information about new products or services, provided you have consented to receive them.</li>
+                    <li>**Service Improvement:** To analyze how our website and services are used, diagnose technical problems, and enhance the overall customer experience.</li>
+                    <li>**Legal Compliance:** To comply with applicable laws, regulations, and legal processes.</li>
+                </ul>
+                
+                <!-- Section 3 --><h3 class="text-xl font-bold mt-6 mb-2">3. Sharing Your Personal Information</h3>
+                <p>We do not sell your Personal Information. We may share your information with the following third parties:</p>
+                <ul class="list-disc list-inside ml-4 space-y-1 text-sm text-primary/80">
+                    <li>**Service Providers:** We share necessary information with third parties who perform services on our behalf (Shipping, Payment Processors, IT).</li>
+                    <li>**Legal Compliance and Protection:** We may disclose your information if required to do so by law.</li>
+                    <li>**Business Transfers:** Your Personal Information may be transferred in the event of a merger, acquisition, or sale of assets.</li>
+                </ul>
+
+                <!-- Section 4 --><h3 class="text-xl font-bold mt-6 mb-2">4. Data Security and Retention</h3>
+                <p>We employ reasonable safeguards to protect your Personal Information. We retain your Personal Information only for as long as necessary to fulfill the purposes outlined in this policy, including retaining data to comply with legal, tax, or accounting requirements.</p>
+                
+                <!-- Section 5 --><h3 class="text-xl font-bold mt-6 mb-2">5. Your Rights</h3>
+                <p>Depending on your location, you may have the right to **Access**, **Rectification**, **Erasure**, and **Opt-Out** of marketing communications.</p>
+
+                <!-- Section 6 --><h3 class="text-xl font-bold mt-6 mb-2">6. Changes to This Policy</h3>
+                <p>We may update this Privacy Policy from time to time. The revised policy will be posted on this page with an updated "Effective Date." We encourage you to review this page periodically for any changes.</p>
+
+                <!-- Section 7 --><h3 class="text-xl font-bold mt-6 mb-2">7. Contact Us</h3>
+                <p>If you have any questions or concerns about this Privacy Policy or your data, please contact us:</p>
+                <ul class="list-disc list-inside ml-4 space-y-1 text-sm text-primary/80">
+                    <li>**By Email:** abigaildabo@gmail.com</li>
+                    <li>**By Phone/WhatsApp:** +234 806 350 4786</li>
+                    <li>**Mailing Address:** New G.R.A Phase 1, Opposite Royal Resident Hotel, Port Harcourt, Rivers State, Nigeria</li>
+                </ul>
+
+            </div>
+        </div>
+    </div>
+    
+    <!-- Modal JavaScript Functions --><script>
+        function openModal(id) {
+            const modal = document.getElementById(id);
+            if (modal) {
+                // Use 'flex' to make the modal visible and centered
+                modal.style.display = 'flex';
+                // Prevent background scrolling while modal is open
+                document.body.style.overflow = 'hidden'; 
+            }
+        }
+
+        function closeModal(id) {
+            const modal = document.getElementById(id);
+            if (modal) {
+                modal.style.display = 'none';
+                // Restore background scrolling
+                document.body.style.overflow = ''; 
+            }
+        }
+
+        // Mobile Menu Toggle Functionality
+        document.addEventListener('DOMContentLoaded', function () {
+            const menuButton = document.getElementById('mobile-menu-button');
+            const mobileMenu = document.getElementById('mobile-menu');
+            const menuLinks = mobileMenu.querySelectorAll('a');
+
+            // Toggle menu visibility on button click
+            menuButton.addEventListener('click', function () {
+                const isExpanded = menuButton.getAttribute('aria-expanded') === 'true';
+                mobileMenu.classList.toggle('hidden');
+                menuButton.setAttribute('aria-expanded', !isExpanded);
+            });
+
+            // Close menu when a link is clicked
+            menuLinks.forEach(function (link) {
+                link.addEventListener('click', function () {
+                    mobileMenu.classList.add('hidden');
+                    menuButton.setAttribute('aria-expanded', 'false');
+                });
+            });
+        });
+
+    </script>
+
+</body>
+</html>
